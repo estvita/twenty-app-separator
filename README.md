@@ -1,19 +1,17 @@
-# WhatsApp Business by separator.biz
+# WhatsApp Cloud: calls and messages
 
-WhatsApp Business calls and messages, Telegram and OLX conversations in Twenty. Separator connects your messenger accounts; this app brings
+WhatsApp Cloud API calls and messages in Twenty. Separator connects your WhatsApp Business numbers; this app brings
 their conversations and WhatsApp calls into Twenty, so your team answers clients from the CRM and every message lands
 on the right Person.
 
 ## What you get
 
-- **Conversations in Twenty.** Each Separator channel (WhatsApp Business API, WhatsApp Web, Telegram Business, OLX)
-  becomes a Twenty message channel. Incoming and outgoing messages, with files, appear in the conversation, and
-  members reply from Twenty.
-- **Clients matched to People.** WhatsApp numbers match the Person Phones field; Telegram and OLX clients match by
-  their id. Each connection chooses when unknown clients get a new Person: always, only once you have written to
-  them, or never.
-- **Read receipts.** Opening a conversation marks the client's messages as read in WhatsApp Business API and Telegram
-  Business; client reads and Telegram deletions reach Twenty.
+- **Conversations in Twenty.** Each WhatsApp number connected in Separator becomes a Twenty message channel.
+  Incoming and outgoing messages, with files, appear in the conversation, and members reply from Twenty.
+- **Clients matched to People.** WhatsApp numbers match the Person Phones field. Each connection chooses when
+  unknown clients get a new Person: always, only once you have written to them, or never.
+- **Read receipts.** Opening a conversation marks the client's messages as read in WhatsApp; client reads reach
+  Twenty.
 - **WhatsApp calls.** Answer and place WhatsApp Business calls in the browser, on the separator.biz page or a
   Person's WhatsApp call tab. Each call goes to Twenty's call log with its participants and recording.
 - **Workflows and AI agents.** Triggers "On message received" and "On message read"; actions "Send Message", "Send
@@ -45,15 +43,28 @@ the first call.
 
 ## Self-hosted Twenty
 
-A self-hosted server takes the app from npm into its marketplace catalog (hourly, or at once with **Synchronize
-catalog** in Admin panel → Applications). Then:
+A self-hosted server installs the app from the Admin panel, no GitHub account or marketplace listing needed.
 
-1. Until Twenty lists the app, turn on **Show unlisted apps** in the filter of Settings → Apps → Marketplace, and
-   install it.
-2. A server admin, signed in to the workspace that installed it, opens Admin panel → Applications → the app and
-   clicks **Claim ownership**. Separator delivers messages and calls through the app's server route, which runs only
-   in the workspace that owns the app; without the claim nothing arrives.
-3. Continue with the setup above.
+**Before you start**
+
+- Twenty 2.75 or later, with outgoing access to the npm registry (registry.npmjs.org).
+- The server is reachable over HTTPS from the internet: Separator delivers messages and calls to it, and the
+  softphone opens inside its pages.
+- A server admin account: Settings shows **Admin Panel**. The first user who signed up on the server is a server
+  admin.
+- On a server with several workspaces, the app works in **one** of them: the workspace that owns the app. Sign in to
+  that workspace before the steps below.
+
+**Install**
+
+1. Open Settings → **Admin Panel** → **Apps** and click **Synchronize catalog**. The server loads the app list from
+   npm; without the click it does so every hour.
+2. In **All App Registrations**, search for **separator** and open **WhatsApp Cloud: calls and messages** by Separator.
+3. Click **Claim** in the red banner "Claim this app" (or **Claim ownership** in the Danger zone) and confirm. The
+   current workspace becomes the app's owner. Separator delivers messages and calls through the app's server route,
+   and Twenty runs it only in the owner workspace: without the claim nothing arrives.
+4. Click **Install** in the banner "Install this app on this workspace", then **Install** on the app page.
+5. Continue with step 2 of [Setup](#setup): each member adds a connection, then link channels in Separator.
 
 ## Pricing
 

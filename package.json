@@ -1,7 +1,7 @@
 {
   "name": "twenty-app-separator",
-  "version": "0.1.1",
-  "description": "WhatsApp Business calls and messages, Telegram and OLX conversations from Separator in Twenty.",
+  "version": "0.1.2",
+  "description": "WhatsApp Cloud API calls and messages from Separator in Twenty.",
   "author": "Separator (https://separator.biz)",
   "homepage": "https://separator.biz",
   "repository": {
@@ -22,7 +22,7 @@
   "keywords": [
     "twenty-app",
     "whatsapp",
-    "telegram",
+    "whatsapp-cloud",
     "messaging",
     "whatsapp-business",
     "calls"

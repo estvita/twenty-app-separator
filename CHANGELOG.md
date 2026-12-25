@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2
+
+- Named "WhatsApp Cloud: calls and messages"; the description covers only WhatsApp Cloud API calls and messages.
+- README: installing on a self-hosted Twenty from the Admin Panel, step by step.
+- Gallery: the Meta Business Partners badge in the bottom right corner.
+
 ## 0.1.1
 
 - Named "WhatsApp Business by separator.biz"; the description starts with WhatsApp Business calls and messages.
