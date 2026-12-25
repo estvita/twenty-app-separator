@@ -55,8 +55,4 @@ jobs:
         # OIDC provenance for private repos
         # env:
         #   TWENTY_APP_PUBLISH_DISABLE_PROVENANCE: 'true'
-        # First release only: the package does not exist yet, so npm cannot have a Trusted Publisher for it.
-        # Remove with the NPM_TOKEN secret once the Trusted Publisher is set.
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: twenty app publish
