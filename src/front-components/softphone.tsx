@@ -50,7 +50,7 @@ const usePersonPhone = (recordId: string | null) => {
           phones: { primaryPhoneNumber: true, primaryPhoneCallingCode: true },
         },
       })
-      .then(({ person }) => {
+      .then(({ person }: { person?: { phones?: { primaryPhoneNumber?: string | null; primaryPhoneCallingCode?: string | null } | null } | null }) => {
         const phones = person?.phones;
         const number = `${phones?.primaryPhoneCallingCode ?? ''}${phones?.primaryPhoneNumber ?? ''}`.replace(/\D/g, '');
         if (active) setDigits(number);
@@ -108,7 +108,7 @@ const fetchPage = async (personId: string | null, search: string, after: string 
         pageInfo: PAGE_INFO,
       },
     });
-    return toPage((callParticipants?.edges ?? []).map((edge) => edge.node.call as CallNode | null), callParticipants?.pageInfo);
+    return toPage((callParticipants?.edges ?? []).map((edge: { node: { call?: unknown } }) => edge.node.call as CallNode | null), callParticipants?.pageInfo);
   }
   if (personId) {
     const { callTargets } = await client.query({
@@ -118,7 +118,7 @@ const fetchPage = async (personId: string | null, search: string, after: string 
         pageInfo: PAGE_INFO,
       },
     });
-    return toPage((callTargets?.edges ?? []).map((edge) => edge.node.call as CallNode | null), callTargets?.pageInfo);
+    return toPage((callTargets?.edges ?? []).map((edge: { node: { call?: unknown } }) => edge.node.call as CallNode | null), callTargets?.pageInfo);
   }
   const { calls } = await client.query({
     calls: {
@@ -127,7 +127,7 @@ const fetchPage = async (personId: string | null, search: string, after: string 
       pageInfo: PAGE_INFO,
     },
   });
-  return toPage((calls?.edges ?? []).map((edge) => edge.node as CallNode), calls?.pageInfo);
+  return toPage((calls?.edges ?? []).map((edge: { node: unknown }) => edge.node as CallNode), calls?.pageInfo);
 };
 
 const formatDuration = (seconds: number) => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;

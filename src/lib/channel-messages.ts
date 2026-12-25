@@ -67,8 +67,8 @@ export const deleteChannelMessages = async (
     },
   });
   const messageIds = [...new Set((messageChannelMessageAssociations?.edges ?? [])
-    .map(({ node }) => node.messageId)
-    .filter((id): id is string => typeof id === 'string'))];
+    .map(({ node }: { node: { messageId?: string | null } }) => node.messageId)
+    .filter((id: string | null | undefined): id is string => typeof id === 'string'))];
   if (!messageIds.length) return 0;
   // Only the messages: channel associations are written by the platform alone.
   await client().mutation({

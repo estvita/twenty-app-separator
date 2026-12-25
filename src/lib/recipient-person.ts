@@ -24,8 +24,8 @@ const findRecipient = async (
     },
   });
   const messageIds = (messageChannelMessageAssociations?.edges ?? [])
-    .map(({ node }) => node.messageId)
-    .filter((id): id is string => typeof id === 'string');
+    .map(({ node }: { node: { messageId?: string | null } }) => node.messageId)
+    .filter((id: string | null | undefined): id is string => typeof id === 'string');
   const writers = new Map<string, { name?: string; personId?: string }>();
   if (messageIds.length) {
     const { messageParticipants } = await client.query({

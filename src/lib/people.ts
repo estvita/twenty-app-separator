@@ -57,8 +57,8 @@ export const findPersonIdsByPhone = async (handle: string): Promise<string[]> =>
     },
   });
   return (people?.edges ?? [])
-    .filter(({ node }) => hasPhone(node.phones as PersonPhones, digits))
-    .map(({ node }) => node.id);
+    .filter(({ node }: { node: { id: string; phones?: unknown } }) => hasPhone(node.phones as PersonPhones, digits))
+    .map(({ node }: { node: { id: string } }) => node.id);
 };
 
 export const findPersonIdsByHandleField = async (field: PersonHandleField, handle: string): Promise<string[]> => {
@@ -68,7 +68,7 @@ export const findPersonIdsByHandleField = async (field: PersonHandleField, handl
       edges: { node: { id: true } },
     },
   });
-  return (people?.edges ?? []).map(({ node }) => node.id);
+  return (people?.edges ?? []).map(({ node }: { node: { id: string } }) => node.id);
 };
 
 const escapeLike = (value: string) => value.replace(/[\\%_]/g, (character) => `\\${character}`);
@@ -96,8 +96,8 @@ export const findPersonIdByName = async (field: PersonHandleField, name: string 
   // Without every candidate in hand, a second person with the same name could be missed.
   if ((people?.totalCount ?? 0) > candidates.length) return undefined;
   const matching = candidates
-    .map(({ node }) => node as { id: string; name?: { firstName?: string; lastName?: string } } & Record<string, unknown>)
-    .filter((person) => normalizeName(`${person.name?.firstName ?? ''} ${person.name?.lastName ?? ''}`) === normalized);
+    .map(({ node }: { node: unknown }) => node as { id: string; name?: { firstName?: string; lastName?: string } } & Record<string, unknown>)
+    .filter((person: { name?: { firstName?: string; lastName?: string } }) => normalizeName(`${person.name?.firstName ?? ''} ${person.name?.lastName ?? ''}`) === normalized);
   const [person] = matching;
   return matching.length === 1 && person && !person[field.name] ? person.id : undefined;
 };
