@@ -1,0 +1,60 @@
+{
+  "name": "twenty-app-separator",
+  "version": "0.1.0",
+  "description": "WhatsApp, Telegram and OLX conversations and WhatsApp calls from Separator in Twenty.",
+  "author": "Separator (https://separator.biz)",
+  "homepage": "https://separator.biz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/estvita/twenty-app-separator.git"
+  },
+  "bugs": {
+    "url": "https://separator.biz/en/support/",
+    "email": "support@separator.biz"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": "^24.5.0 || ^26.5.1",
+    "npm": "please-use-yarn",
+    "yarn": ">=4.0.2",
+    "twenty": ">=2.74.0"
+  },
+  "keywords": [
+    "twenty-app",
+    "whatsapp",
+    "telegram",
+    "messaging"
+  ],
+  "packageManager": "yarn@4.18.1",
+  "frontComponentSharedDependencies": [
+    "react",
+    "react-dom/client"
+  ],
+  "scripts": {
+    "twenty": "twenty",
+    "lint": "oxlint -c .oxlintrc.json .",
+    "lint:fix": "oxlint --fix -c .oxlintrc.json .",
+    "typecheck": "tsgo --noEmit -p tsconfig.spec.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:unit": "vitest run --config vitest.unit.config.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "@types/react": "^19.0.0",
+    "@typescript/native-preview": "^7.0.0-dev.20260116.1",
+    "oxlint": "^0.16.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sharp": "^0.35.6",
+    "twenty-client-sdk": "2.74.0",
+    "twenty-sdk": "2.74.0",
+    "twenty-ui": "2.74.0",
+    "typescript": "^5.9.3",
+    "vite-tsconfig-paths": "^4.2.1",
+    "vitest": "^4.1.12"
+  },
+  "dependencies": {
+    "libphonenumber-js": "1.13.19"
+  }
+}

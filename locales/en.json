@@ -1,0 +1,91 @@
+{
+  "Add a Separator connection in Settings → separator.biz to answer WhatsApp calls.": "Add a Separator connection in Settings → separator.biz to answer WhatsApp calls.",
+  "Add a Separator connection in this app, then choose your channels in Separator.": "Add a Separator connection in this app, then choose your channels in Separator.",
+  "Add a Separator connection to choose this setting.": "Add a Separator connection to choose this setting.",
+  "All calls": "All calls",
+  "Approve the Separator app AI permission in Twenty to receive Inbox notifications.": "Approve the Separator app AI permission in Twenty to receive Inbox notifications.",
+  "By contact": "By contact",
+  "Call over WhatsApp": "Call over WhatsApp",
+  "Calls": "Calls",
+  "Choose channels in Separator": "Choose channels in Separator",
+  "Clients I’ve messaged and received messages from.": "Clients I’ve messaged and received messages from.",
+  "Clients I’ve messaged.": "Clients I’ve messaged.",
+  "Connect Separator": "Connect Separator",
+  "Connected channels": "Connected channels",
+  "Connection to configure": "Connection to configure",
+  "Contact": "Contact",
+  "Contact auto-creation": "Contact auto-creation",
+  "Could not load connection details. Refresh the page.": "Could not load connection details. Refresh the page.",
+  "Could not load the calls. Try again.": "Could not load the calls. Try again.",
+  "Could not load this setting. Refresh the page.": "Could not load this setting. Refresh the page.",
+  "Could not open the contact.": "Could not open the contact.",
+  "Could not open the softphone. Refresh the page.": "Could not open the softphone. Refresh the page.",
+  "Could not save this setting. Try again.": "Could not save this setting. Try again.",
+  "Could not start the call. Try again.": "Could not start the call. Try again.",
+  "Create People for the clients of this connection’s Separator channels. Existing contacts are always linked.": "Create People for the clients of this connection’s Separator channels. Existing contacts are always linked.",
+  "Date": "Date",
+  "Declined": "Declined",
+  "Don’t create contacts.": "Don’t create contacts.",
+  "Duration": "Duration",
+  "Failed": "Failed",
+  "Incoming": "Incoming",
+  "Last call": "Last call",
+  "Listen to the recording": "Listen to the recording",
+  "Loading connection details...": "Loading connection details...",
+  "Loading...": "Loading...",
+  "Missed": "Missed",
+  "No WhatsApp number sends its calls to this workspace yet. Choose this workspace in the call settings of a number in Separator.": "No WhatsApp number sends its calls to this workspace yet. Choose this workspace in the call settings of a number in Separator.",
+  "No answer": "No answer",
+  "No calls found.": "No calls found.",
+  "No calls yet.": "No calls yet.",
+  "No channels have sent messages yet.": "No channels have sent messages yet.",
+  "None": "None",
+  "Number": "Number",
+  "Open the WhatsApp softphone to call from Twenty.": "Open the WhatsApp softphone to call from Twenty.",
+  "Open the contact": "Open the contact",
+  "Outgoing": "Outgoing",
+  "Recording": "Recording",
+  "Search by name or number": "Search by name or number",
+  "Search calls": "Search calls",
+  "Send notifications": "Send notifications",
+  "Sent": "Sent",
+  "Sent and Received": "Sent and Received",
+  "Show calls": "Show calls",
+  "Show incoming messages from my Separator connections in my Twenty Inbox.": "Show incoming messages from my Separator connections in my Twenty Inbox.",
+  "Show more": "Show more",
+  "Status": "Status",
+  "Stop the recording": "Stop the recording",
+  "WhatsApp softphone": "WhatsApp softphone",
+  "Your Separator connection no longer works. Connect Separator again in Settings → separator.biz.": "Your Separator connection no longer works. Connect Separator again in Settings → separator.biz.",
+  "commandMenuItem.label": {
+    "Call on WhatsApp": "Call on WhatsApp"
+  },
+  "commandMenuItem.shortLabel": {
+    "WhatsApp call": "WhatsApp call"
+  },
+  "fieldMetadata.description": {
+    "Numeric Telegram user id. Messages of Separator Telegram bots link to the person on it.": "Numeric Telegram user id. Messages of Separator Telegram bots link to the person on it.",
+    "OLX user id. Messages of Separator OLX accounts link to the person on it.": "OLX user id. Messages of Separator OLX accounts link to the person on it."
+  },
+  "fieldMetadata.label": {
+    "OLX ID (Separator)": "OLX ID (Separator)",
+    "Telegram ID (Separator)": "Telegram ID (Separator)"
+  },
+  "navigationMenuItem.name": {
+    "separator.biz": "separator.biz"
+  },
+  "pageLayout.name": {
+    "separator.biz": "separator.biz"
+  },
+  "pageLayoutTab.title": {
+    "Softphone": "Softphone",
+    "WhatsApp call": "WhatsApp call"
+  },
+  "pageLayoutWidget.title": {
+    "Softphone": "Softphone",
+    "WhatsApp call": "WhatsApp call"
+  },
+  "settingsMenuItem.title": {
+    "separator.biz": "separator.biz"
+  }
+}

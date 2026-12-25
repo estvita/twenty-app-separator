@@ -1,0 +1,66 @@
+# Separator for Twenty
+
+Work with WhatsApp, Telegram and OLX clients in Twenty. Separator connects your messenger accounts; this app brings
+their conversations and WhatsApp calls into Twenty, so your team answers clients from the CRM and every message lands
+on the right Person.
+
+## What you get
+
+- **Conversations in Twenty.** Each Separator channel (WhatsApp Business API, WhatsApp Web, Telegram Business, OLX)
+  becomes a Twenty message channel. Incoming and outgoing messages, with files, appear in the conversation, and
+  members reply from Twenty.
+- **Clients matched to People.** WhatsApp numbers match the Person Phones field; Telegram and OLX clients match by
+  their id. Each connection chooses when unknown clients get a new Person: always, only once you have written to
+  them, or never.
+- **Read receipts.** Opening a conversation marks the client's messages as read in WhatsApp Business API and Telegram
+  Business; client reads and Telegram deletions reach Twenty.
+- **WhatsApp calls.** Answer and place WhatsApp Business calls in the browser, on the separator.biz page or a
+  Person's WhatsApp call tab. Each call goes to Twenty's call log with its participants and recording.
+- **Workflows and AI agents.** Triggers "On message received" and "On message read"; actions "Send Message", "Send
+  WhatsApp template" and "Reply in Separator conversation", also available as AI agent tools, for example for AI
+  auto-replies.
+- **Inbox notifications** about new messages and incoming calls, which each member can turn off.
+
+## Important: how calls ring
+
+A call rings only in a browser tab where the softphone is open: the separator.biz page or a Person's WhatsApp call
+tab. Without an open softphone a member gets only an Inbox notification and cannot answer. The audio goes between the
+browser and WhatsApp; closing or reloading the tab drops the current call. The browser asks for microphone access on
+the first call.
+
+## Requirements
+
+- A Separator account at separator.biz with at least one channel.
+- A paid Separator subscription for each channel. WhatsApp calls need a WhatsApp Business API number with calling
+  enabled.
+
+## Setup
+
+1. Install the app from the marketplace.
+2. Each member who answers clients opens Settings → Apps preferences → Separator → **Add connection** and signs in
+   to Separator.
+3. In Separator, open **CRM → Twenty** and link channels to the workspace. For calls, choose the workspace in the
+   call settings of the WhatsApp number.
+4. Send a message to a linked channel: its conversation appears in Twenty.
+
+## Pricing
+
+The app is free. Separator channels are paid subscriptions; see separator.biz for plans and prices. Meta bills
+WhatsApp Business API template messages separately.
+
+## Privacy
+
+- **What leaves the workspace, and why:** replies, templates and files your members send, read receipts, and the
+  numbers members call. They go to Separator (separator.biz), which delivers them to the client's messenger. On
+  connection, Separator also receives the workspace id and the member id, so it can push conversations to the right
+  member.
+- **What comes in:** client messages, files, call details and call recordings, written into your workspace.
+- **Retention:** Separator keeps call recordings for 2 days, until the app copies them into Twenty. Other data is
+  handled as described in the Separator privacy policy (separator.biz/en/privacy).
+- **AI:** the app sends no data to AI providers; AI replies use only the agents configured in your workspace.
+- **Deletion:** disconnecting in Twenty stops all transfer for that member. Uninstalling the app deletes its channels
+  and conversations from Twenty. To delete data kept by Separator, contact Separator support.
+
+## Support
+
+Support: support@separator.biz or the form at separator.biz/en/support. Terms of service: separator.biz/en/terms-of-service.

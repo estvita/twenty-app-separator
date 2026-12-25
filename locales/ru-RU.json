@@ -1,0 +1,91 @@
+{
+  "Add a Separator connection in Settings → separator.biz to answer WhatsApp calls.": "Чтобы отвечать на звонки WhatsApp, добавьте подключение Separator в Настройки → separator.biz.",
+  "Add a Separator connection in this app, then choose your channels in Separator.": "Подключите Separator в этом приложении, затем выберите каналы в Separator.",
+  "Add a Separator connection to choose this setting.": "Подключите Separator, чтобы выбрать эту настройку.",
+  "All calls": "Все звонки",
+  "Approve the Separator app AI permission in Twenty to receive Inbox notifications.": "Подтвердите разрешение AI для приложения Separator в Twenty, чтобы получать уведомления в Inbox.",
+  "By contact": "По контакту",
+  "Call over WhatsApp": "Позвонить через WhatsApp",
+  "Calls": "Звонки",
+  "Choose channels in Separator": "Выбрать каналы в Separator",
+  "Clients I’ve messaged and received messages from.": "Клиенты, которым я писал и от которых получал сообщения.",
+  "Clients I’ve messaged.": "Клиенты, которым я писал.",
+  "Connect Separator": "Подключение Separator",
+  "Connected channels": "Подключённые каналы",
+  "Connection to configure": "Подключение для настройки",
+  "Contact": "Контакт",
+  "Contact auto-creation": "Автосоздание контактов",
+  "Could not load connection details. Refresh the page.": "Не удалось загрузить данные подключения. Обновите страницу.",
+  "Could not load the calls. Try again.": "Не удалось загрузить звонки. Попробуйте ещё раз.",
+  "Could not load this setting. Refresh the page.": "Не удалось загрузить настройку. Обновите страницу.",
+  "Could not open the contact.": "Не удалось открыть контакт.",
+  "Could not open the softphone. Refresh the page.": "Не удалось открыть софтфон. Обновите страницу.",
+  "Could not save this setting. Try again.": "Не удалось сохранить настройку. Повторите попытку.",
+  "Could not start the call. Try again.": "Не удалось начать звонок. Попробуйте ещё раз.",
+  "Create People for the clients of this connection’s Separator channels. Existing contacts are always linked.": "Создавать контакты для клиентов каналов Separator этого подключения. Существующие контакты привязываются всегда.",
+  "Date": "Дата",
+  "Declined": "Отклонён",
+  "Don’t create contacts.": "Не создавать контакты.",
+  "Duration": "Длительность",
+  "Failed": "Не удался",
+  "Incoming": "Входящий",
+  "Last call": "Последний звонок",
+  "Listen to the recording": "Прослушать запись",
+  "Loading connection details...": "Загрузка данных подключения...",
+  "Loading...": "Загрузка...",
+  "Missed": "Пропущенный",
+  "No WhatsApp number sends its calls to this workspace yet. Choose this workspace in the call settings of a number in Separator.": "Пока ни один номер WhatsApp не передаёт звонки в это рабочее пространство. Выберите его в настройках звонков номера в Separator.",
+  "No answer": "Без ответа",
+  "No calls found.": "Звонки не найдены.",
+  "No calls yet.": "Звонков пока нет.",
+  "No channels have sent messages yet.": "Каналы ещё не отправляли сообщения.",
+  "None": "Не создавать",
+  "Number": "Номер",
+  "Open the WhatsApp softphone to call from Twenty.": "Откройте софтфон WhatsApp, чтобы звонить из Twenty.",
+  "Open the contact": "Открыть контакт",
+  "Outgoing": "Исходящий",
+  "Recording": "Запись",
+  "Search by name or number": "Поиск по имени или номеру",
+  "Search calls": "Поиск звонков",
+  "Send notifications": "Отправлять уведомления",
+  "Sent": "Отправленные",
+  "Sent and Received": "Отправленные и полученные",
+  "Show calls": "Показывать звонки",
+  "Show incoming messages from my Separator connections in my Twenty Inbox.": "Показывать входящие сообщения моих подключений Separator в моём Inbox в Twenty.",
+  "Show more": "Показать ещё",
+  "Status": "Статус",
+  "Stop the recording": "Остановить запись",
+  "WhatsApp softphone": "Софтфон WhatsApp",
+  "Your Separator connection no longer works. Connect Separator again in Settings → separator.biz.": "Подключение Separator больше не работает. Подключите Separator заново в Настройки → separator.biz.",
+  "commandMenuItem.label": {
+    "Call on WhatsApp": "Позвонить в WhatsApp"
+  },
+  "commandMenuItem.shortLabel": {
+    "WhatsApp call": "Звонок WhatsApp"
+  },
+  "fieldMetadata.description": {
+    "Numeric Telegram user id. Messages of Separator Telegram bots link to the person on it.": "Числовой id пользователя Telegram. По нему сообщения Telegram-ботов Separator привязываются к человеку.",
+    "OLX user id. Messages of Separator OLX accounts link to the person on it.": "Id пользователя OLX. По нему сообщения аккаунтов OLX в Separator привязываются к человеку."
+  },
+  "fieldMetadata.label": {
+    "OLX ID (Separator)": "OLX ID (Separator)",
+    "Telegram ID (Separator)": "Telegram ID (Separator)"
+  },
+  "navigationMenuItem.name": {
+    "separator.biz": "separator.biz"
+  },
+  "pageLayout.name": {
+    "separator.biz": "separator.biz"
+  },
+  "pageLayoutTab.title": {
+    "Softphone": "Софтфон",
+    "WhatsApp call": "Звонок WhatsApp"
+  },
+  "pageLayoutWidget.title": {
+    "Softphone": "Софтфон",
+    "WhatsApp call": "Звонок WhatsApp"
+  },
+  "settingsMenuItem.title": {
+    "separator.biz": "separator.biz"
+  }
+}
