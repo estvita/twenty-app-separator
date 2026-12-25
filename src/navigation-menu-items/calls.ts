@@ -9,7 +9,7 @@ import {
 export default defineNavigationMenuItem({
   universalIdentifier: CALLS_NAVIGATION_MENU_ITEM_UNIVERSAL_IDENTIFIER,
   type: NavigationMenuItemType.PAGE_LAYOUT,
-  name: 'separator.biz',
+  name: 'WhatsApp Calls',
   icon: 'IconPhone',
   position: 100,
   pageLayoutUniversalIdentifier: CALLS_PAGE_LAYOUT_UNIVERSAL_IDENTIFIER,

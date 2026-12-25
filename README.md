@@ -12,7 +12,7 @@ on the right Person.
   unknown clients get a new Person: always, only once you have written to them, or never.
 - **Read receipts.** Opening a conversation marks the client's messages as read in WhatsApp; client reads reach
   Twenty.
-- **WhatsApp calls.** Answer and place WhatsApp Business calls in the browser, on the separator.biz page or a
+- **WhatsApp calls.** Answer and place WhatsApp Business calls in the browser, on the WhatsApp Calls page or a
   Person's WhatsApp call tab. Each call goes to Twenty's call log with its participants and recording.
 - **Workflows and AI agents.** Triggers "On message received" and "On message read"; actions "Send Message", "Send
   WhatsApp template" and "Reply in Separator conversation", also available as AI agent tools, for example for AI
@@ -21,7 +21,7 @@ on the right Person.
 
 ## Important: how calls ring
 
-A call rings only in a browser tab where the softphone is open: the separator.biz page or a Person's WhatsApp call
+A call rings only in a browser tab where the softphone is open: the WhatsApp Calls page or a Person's WhatsApp call
 tab. Without an open softphone a member gets only an Inbox notification and cannot answer. The audio goes between the
 browser and WhatsApp; closing or reloading the tab drops the current call. The browser asks for microphone access on
 the first call.

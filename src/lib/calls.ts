@@ -63,7 +63,7 @@ export const notifyRingingCall = async (call: PushCall) => {
     threadKey: `separator-call:${call.external_id}`,
     idempotencyKey: `separator-call-ringing:${call.external_id}`,
     title: `WhatsApp: ${caller(call)}`,
-    text: `Incoming WhatsApp call to ${call.line}. Answer it on the separator.biz page.`,
+    text: `Incoming WhatsApp call to ${call.line}. Answer it on the WhatsApp Calls page.`,
   });
   return { notified: enabled.length };
 };

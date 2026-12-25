@@ -7,10 +7,10 @@ import {
   SOFTPHONE_COMPONENT_UNIVERSAL_IDENTIFIER,
 } from 'src/constants/universal-identifiers';
 
-// "separator.biz" page of the left menu: the softphone, where members answer and place WhatsApp calls.
+// "WhatsApp Calls" page of the left menu: the softphone, where members answer and place WhatsApp calls.
 export default definePageLayout({
   universalIdentifier: CALLS_PAGE_LAYOUT_UNIVERSAL_IDENTIFIER,
-  name: 'separator.biz',
+  name: 'WhatsApp Calls',
   type: 'STANDALONE_PAGE',
   tabs: [
     {

@@ -98,7 +98,7 @@ channels ignore it.
 
 ## WhatsApp calls
 
-> **Important.** A call rings only in a browser tab where the softphone is open: the **WhatsApp calls** page of the
+> **Important.** A call rings only in a browser tab where the softphone is open: the **WhatsApp Calls** page of the
 > left menu or a person's **WhatsApp call** tab. Twenty does not ring and carries no audio. The softphone is a
 > Separator page inside Twenty (`/waba/phone/`); the call's audio goes between the member's browser and WhatsApp
 > (WebRTC), and Separator only passes the call setup. With no softphone open, the member gets only an Inbox

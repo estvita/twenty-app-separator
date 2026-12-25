@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3
+
+- The softphone page and its left menu item are named "WhatsApp Calls" ("Звонки WhatsApp" in Russian) instead of
+  "separator.biz"; the incoming call notification names the page the same way.
+- Gallery: the Meta Business Partners badge sits inside the app window.
+
 ## 0.1.2
 
 - Named "WhatsApp Cloud: calls and messages"; the description covers only WhatsApp Cloud API calls and messages.
