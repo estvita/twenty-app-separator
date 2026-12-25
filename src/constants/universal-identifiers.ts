@@ -1,5 +1,5 @@
-export const APP_DISPLAY_NAME = 'separator.biz';
-export const APP_DESCRIPTION = 'Messages and WhatsApp calls from Separator channels in Twenty.';
+export const APP_DISPLAY_NAME = 'WhatsApp Business by separator.biz';
+export const APP_DESCRIPTION = 'WhatsApp Business calls and messages, Telegram and OLX conversations from Separator in Twenty.';
 export const APPLICATION_UNIVERSAL_IDENTIFIER = 'cb552671-e195-464a-8c45-b18ffd082c13';
 export const DEFAULT_ROLE_UNIVERSAL_IDENTIFIER = '5d0364be-2115-4f71-a3a9-4a36b2731388';
 export const HEALTH_CHECK_UNIVERSAL_IDENTIFIER = 'de0b0c57-a9e5-4b75-9833-5f74a6b31be2';

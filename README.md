@@ -1,6 +1,6 @@
-# Separator for Twenty
+# WhatsApp Business by separator.biz
 
-Work with WhatsApp, Telegram and OLX clients in Twenty. Separator connects your messenger accounts; this app brings
+WhatsApp Business calls and messages, Telegram and OLX conversations in Twenty. Separator connects your messenger accounts; this app brings
 their conversations and WhatsApp calls into Twenty, so your team answers clients from the CRM and every message lands
 on the right Person.
 
@@ -37,11 +37,23 @@ the first call.
 ## Setup
 
 1. Install the app from the marketplace.
-2. Each member who answers clients opens Settings → Apps preferences → Separator → **Add connection** and signs in
+2. Each member who answers clients opens Settings → Apps preferences → separator.biz → **Add connection** and signs in
    to Separator.
 3. In Separator, open **CRM → Twenty** and link channels to the workspace. For calls, choose the workspace in the
    call settings of the WhatsApp number.
 4. Send a message to a linked channel: its conversation appears in Twenty.
+
+## Self-hosted Twenty
+
+A self-hosted server takes the app from npm into its marketplace catalog (hourly, or at once with **Synchronize
+catalog** in Admin panel → Applications). Then:
+
+1. Until Twenty lists the app, turn on **Show unlisted apps** in the filter of Settings → Apps → Marketplace, and
+   install it.
+2. A server admin, signed in to the workspace that installed it, opens Admin panel → Applications → the app and
+   clicks **Claim ownership**. Separator delivers messages and calls through the app's server route, which runs only
+   in the workspace that owns the app; without the claim nothing arrives.
+3. Continue with the setup above.
 
 ## Pricing
 

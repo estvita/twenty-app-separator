@@ -1,7 +1,7 @@
 {
   "name": "twenty-app-separator",
-  "version": "0.1.0",
-  "description": "WhatsApp, Telegram and OLX conversations and WhatsApp calls from Separator in Twenty.",
+  "version": "0.1.1",
+  "description": "WhatsApp Business calls and messages, Telegram and OLX conversations from Separator in Twenty.",
   "author": "Separator (https://separator.biz)",
   "homepage": "https://separator.biz",
   "repository": {
@@ -23,7 +23,9 @@
     "twenty-app",
     "whatsapp",
     "telegram",
-    "messaging"
+    "messaging",
+    "whatsapp-business",
+    "calls"
   ],
   "packageManager": "yarn@4.18.1",
   "frontComponentSharedDependencies": [

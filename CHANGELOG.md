@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Named "WhatsApp Business by separator.biz"; the description starts with WhatsApp Business calls and messages.
+- README: setup on a self-hosted Twenty (Claim ownership in the admin panel).
+
 ## 0.1.0
 
 First release.
