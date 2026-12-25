@@ -47,9 +47,6 @@ jobs:
       - name: Lint
         run: yarn lint
 
-      - name: Typecheck
-        run: yarn typecheck
-
       - name: Unit tests
         run: yarn test:unit
 
@@ -58,3 +55,8 @@ jobs:
         env:
           TWENTY_API_URL: ${{ steps.twenty.outputs.server-url }}
           TWENTY_API_KEY: ${{ steps.twenty.outputs.api-key }}
+
+      # After the integration tests: their setup applies the app, which generates the typed API client
+      # (twenty-client-sdk/core) from the workspace schema; without it the typecheck has no types.
+      - name: Typecheck
+        run: yarn typecheck
